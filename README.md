@@ -2,11 +2,13 @@
 
 Founder and engineer at Herran Dynamics S.A.S. Building automation infrastructure for hospitality operations out of Cartagena, Colombia.
 
-Three companies operate on code I wrote. The public slice lives in the repositories below; the rest is proprietary.
+Three companies run on code I wrote. The repositories below are open-sourced slices of that internal tooling; the rest stays proprietary.
 
 ### Public
 
-- **[whapi-agent](https://github.com/AlexHerranr/whapi-agent)** — TypeScript runtime for WhatsApp AI agents on WHAPI.cloud. Message buffering, tool calling, SQLite state.
+- **[whapi-agent](https://github.com/AlexHerranr/whapi-agent)** — TypeScript runtime for WhatsApp AI agents on WHAPI.cloud. Per-chat message buffering, tool calling, SQLite state.
+- **[whatsdeck](https://github.com/AlexHerranr/whatsdeck)** — Linux desktop app for running multiple WhatsApp Web accounts side by side. Isolated sessions per account, one window. Electron + TypeScript.
+- **[beds24-mcp](https://github.com/AlexHerranr/beds24-mcp)** — MCP server for the Beds24 PMS API. Ten tools for bookings, properties, availability, and pricing, usable from any MCP-compatible client. Published on npm as `@herrandynamics/beds24-mcp`.
 
 ### Work (private)
 
